@@ -1,0 +1,857 @@
+
+{
+  "kind": "youtube#searchListResponse",
+  "etag": "7E3qO3xu_WWUm3HDctuQnZ8TH28",
+  "nextPageToken": "CBkQAA",
+  "regionCode": "KR",
+  "pageInfo": {
+    "totalResults": 1000000,
+    "resultsPerPage": 25
+  },
+  "items": [
+    {
+      "kind": "youtube#searchResult",
+      "etag": "CxtmxtQLvoWeSYMDTREuJ48RPQA",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "4YzQEjqs4dA"
+      },
+      "snippet": {
+        "publishedAt": "2025-12-11T00:00:05Z",
+        "channelId": "UChuLeaTGRcfzo0UjL-2qSbQ",
+        "title": "Day 1 Recap Show - Florence Pipe Pro Presented by HTA",
+        "description": "Kaipo Guerrero and Rocky Cannon dissect an intense but brief start to the Florence Pipe Pro with jaw-dropping barrels and ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/4YzQEjqs4dA/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/4YzQEjqs4dA/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/4YzQEjqs4dA/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          }
+        },
+        "channelTitle": "World Surf League",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-12-11T00:00:05Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "58yD1b19Sv7lWdMSBK8LWwecUTA",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "X11Nr_1cUNo"
+      },
+      "snippet": {
+        "publishedAt": "2025-12-10T22:16:15Z",
+        "channelId": "UChuLeaTGRcfzo0UjL-2qSbQ",
+        "title": "LIVE - Florence Pipe Pro Presented by HTA - Day 1",
+        "description": "The Hawaiʻi/Tahiti Nui Qualifying Series (QS) season conclusion is set at surfing's mecca of Pipeline for the 2025 Florence Pipe ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/X11Nr_1cUNo/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/X11Nr_1cUNo/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/X11Nr_1cUNo/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          }
+        },
+        "channelTitle": "World Surf League",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-12-10T22:16:15Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "A_8ELShXa1J8cjTHGd23UFGbYcE",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "E4E-rIjfPe0"
+      },
+      "snippet": {
+        "publishedAt": "2020-01-17T05:02:25Z",
+        "channelId": "UC52ZqHVQz5OoGhvbWiRal6g",
+        "title": "Surf",
+        "description": "Provided to YouTube by Warner Records Surf · Mac Miller Circles ℗ 2020 Warner Records Inc. Recording Assistant: Ben Fletcher ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/E4E-rIjfPe0/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/E4E-rIjfPe0/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/E4E-rIjfPe0/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          }
+        },
+        "channelTitle": "Mac Miller - Topic",
+        "liveBroadcastContent": "none",
+        "publishTime": "2020-01-17T05:02:25Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "0gAOHoknxtcWkQwOWh8UvOIdhM4",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "0hM7jmiwGz8"
+      },
+      "snippet": {
+        "publishedAt": "2023-02-14T20:30:00Z",
+        "channelId": "UCvOh9i-BOFzu51rpj33fGag",
+        "title": "Isn&#39;t this the dreamiest looking wave? #shorts",
+        "description": "BAREFOOT SURF TUTORIALS Our Online Coaching Platform & App 7-Day Free Trial to Access 25+ Complete Online ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/0hM7jmiwGz8/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/0hM7jmiwGz8/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/0hM7jmiwGz8/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          }
+        },
+        "channelTitle": "Barefoot Surf",
+        "liveBroadcastContent": "none",
+        "publishTime": "2023-02-14T20:30:00Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "TJFt4m7kIrlQTFVIuiZVbWh7l7s",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "rSvCKNFZCAE"
+      },
+      "snippet": {
+        "publishedAt": "2022-02-22T23:00:20Z",
+        "channelId": "UCzcQOTuXYGuCvTekySb_CeQ",
+        "title": "No Fin Spin #surfersofbali #surfing #surfers",
+        "description": "Surfer: Brittany Hokulani Penaroza: https://www.instagram.com/britroza/ Subscribe to this channel here: https://bit.ly/2Tu1Poz You ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/rSvCKNFZCAE/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/rSvCKNFZCAE/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/rSvCKNFZCAE/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          }
+        },
+        "channelTitle": "Surfers of Bali",
+        "liveBroadcastContent": "none",
+        "publishTime": "2022-02-22T23:00:20Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "E1bcwn2pOefaqeWO4H5io4rFGP0",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "a2NxgF2aSDw"
+      },
+      "snippet": {
+        "publishedAt": "2022-08-22T07:30:02Z",
+        "channelId": "UCOtHosOqPe9d6vLy-8LfHzQ",
+        "title": "Kelis Kaleopaa surfing at Sayulita during Mexi Log Fest 2022 | Highlight from the RAW DAYS",
+        "description": "Mexi Log Fest 2022 with stylish loggers around the world. Footage by Heiko Bothe. Full edit: ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/a2NxgF2aSDw/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/a2NxgF2aSDw/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/a2NxgF2aSDw/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          }
+        },
+        "channelTitle": "NobodySurf : Surfing Videos",
+        "liveBroadcastContent": "none",
+        "publishTime": "2022-08-22T07:30:02Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "SERrUP0eWzq5R9fppMfadWa2h3Y",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "Mbmric1aOg4"
+      },
+      "snippet": {
+        "publishedAt": "2025-12-11T19:33:59Z",
+        "channelId": "UCyfKBloDWLyv4lHewP_cbpA",
+        "title": "Core Lord Surf History with TOM CURREN!",
+        "description": "Tom Curren and the legendary rip Curl Tide watch. #tomcurren #shorts #surfing #ripcurl.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/Mbmric1aOg4/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/Mbmric1aOg4/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/Mbmric1aOg4/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          }
+        },
+        "channelTitle": "STERLING SPENCER",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-12-11T19:33:59Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "jzBfI1jC0zJ4LfkW6uERnXq4yDo",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "f05pFGaHP4c"
+      },
+      "snippet": {
+        "publishedAt": "2025-12-09T20:43:00Z",
+        "channelId": "UCo_q6aOlvPH7M-j_XGWVgXg",
+        "title": "SURFERS WORST NIGHTMARE AT XXL OUTER REEF SESSION",
+        "description": "FUNDAY MERCHANDISE https://fundaysurf.com/ - JAMIE O'BRIEN SURF SCHOOL - TURTLE BAY - NORTH SHORE OAHU ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/f05pFGaHP4c/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/f05pFGaHP4c/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/f05pFGaHP4c/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          }
+        },
+        "channelTitle": "Jamie O'Brien",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-12-09T20:43:00Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "4AbSm_heKISi5WIHQMDvRY4NJ8o",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "qP_zK9QcDQk"
+      },
+      "snippet": {
+        "publishedAt": "2025-12-11T04:57:51Z",
+        "channelId": "UCDawiafJg2w0t1dVcI3e6Zw",
+        "title": "HALEIWA was Absolutely FIRING Today🔥Super Competitive |12.10.2025 | Surfing North Shore Oahu Hawaii",
+        "description": "Surfing Hawaii #surfinghawaii, #surfing, #bigwaves, #waves, #wsl, #northshore.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/qP_zK9QcDQk/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/qP_zK9QcDQk/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/qP_zK9QcDQk/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          }
+        },
+        "channelTitle": "Surf Kawela Hawaii",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-12-11T04:57:51Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "8lUyqDGLTxd-i5cyDuHkxSG_9n4",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "tU4pRA5KQFM"
+      },
+      "snippet": {
+        "publishedAt": "2023-12-23T14:04:08Z",
+        "channelId": "UCIWp84MTu5gacLh-GoJ8QGg",
+        "title": "Surf tips: How to duckdive",
+        "description": "Duckdiving is a super power if you know how to do it well. Enables you to avoid a whole lot of suffering. Here are the things that ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/tU4pRA5KQFM/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/tU4pRA5KQFM/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/tU4pRA5KQFM/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          }
+        },
+        "channelTitle": "Basis Surf",
+        "liveBroadcastContent": "none",
+        "publishTime": "2023-12-23T14:04:08Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "Kn15tZ2U35w7nYSY2TOgIsW6D8c",
+      "id": {
+        "kind": "youtube#channel",
+        "channelId": "UC--3c8RqSfAqYBdDjIG3UNA"
+      },
+      "snippet": {
+        "publishedAt": "2019-02-18T17:03:24Z",
+        "channelId": "UC--3c8RqSfAqYBdDjIG3UNA",
+        "title": "Red Bull Surfing",
+        "description": "Welcome to the official Red Bull Surfing YouTube Channel! Watch weekly surf videos from across the world, with the likes of ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://yt3.ggpht.com/8UQtJM5sA-1kkoARPb_PF1IGNPd5Rn5fGWAXlClu5znXvENTYCCEpa083lpYMZ_O-hhA3f8q=s88-c-k-c0xffffffff-no-rj-mo"
+          },
+          "medium": {
+            "url": "https://yt3.ggpht.com/8UQtJM5sA-1kkoARPb_PF1IGNPd5Rn5fGWAXlClu5znXvENTYCCEpa083lpYMZ_O-hhA3f8q=s240-c-k-c0xffffffff-no-rj-mo"
+          },
+          "high": {
+            "url": "https://yt3.ggpht.com/8UQtJM5sA-1kkoARPb_PF1IGNPd5Rn5fGWAXlClu5znXvENTYCCEpa083lpYMZ_O-hhA3f8q=s800-c-k-c0xffffffff-no-rj-mo"
+          }
+        },
+        "channelTitle": "Red Bull Surfing",
+        "liveBroadcastContent": "none",
+        "publishTime": "2019-02-18T17:03:24Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "E5FjGvtUnZntFloCWOH-gQReph0",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "QkJ6Dp1eciY"
+      },
+      "snippet": {
+        "publishedAt": "2025-12-09T19:21:35Z",
+        "channelId": "UCSPWnWuVALjpQ0s2RL46Wzw",
+        "title": "I try surfing in Arizona 🫢",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/QkJ6Dp1eciY/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/QkJ6Dp1eciY/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/QkJ6Dp1eciY/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          }
+        },
+        "channelTitle": "jade darmawangsa",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-12-09T19:21:35Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "A4k7jcOjziVdEo7xrsVj-cH8F5o",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "IiPk1VmKJTc"
+      },
+      "snippet": {
+        "publishedAt": "2023-02-18T19:00:10Z",
+        "channelId": "UCjIuqG1hCxUdLLxOD_uR0vQ",
+        "title": "Kelly Slaters Back Side No Grab at Pipeline",
+        "description": "11x World Champion Kelly Slater makes this wave without grabbing his rail. Only Kelly could! Just a reminder, Pipeline is no joke.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/IiPk1VmKJTc/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/IiPk1VmKJTc/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/IiPk1VmKJTc/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          }
+        },
+        "channelTitle": "Surfers of Hawaii",
+        "liveBroadcastContent": "none",
+        "publishTime": "2023-02-18T19:00:10Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "IAd6Hrt9l_bnjO89mI4Hs4L0bjc",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "1mXQaSA3-rE"
+      },
+      "snippet": {
+        "publishedAt": "2023-08-28T20:43:44Z",
+        "channelId": "UCKo-NbWOxnxBnU41b-AoKeA",
+        "title": "The locals of Teahupo’o doing what they do best 👍",
+        "description": "Watch the full film: https://www.surfer.com/trending-news/locals-only-teahupoo-super-surf-edit : Matahi Drollet : Tucker ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/1mXQaSA3-rE/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/1mXQaSA3-rE/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/1mXQaSA3-rE/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          }
+        },
+        "channelTitle": "SURFER",
+        "liveBroadcastContent": "none",
+        "publishTime": "2023-08-28T20:43:44Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "jR6WH1iExIhl91d0caWLFyTdi9A",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "Rvhj2Z1jB8A"
+      },
+      "snippet": {
+        "publishedAt": "2025-08-09T02:10:42Z",
+        "channelId": "UCA9V7lYDPCyqW4rzMUr5UuA",
+        "title": "7yrd surfer scorpions on sand! 🦂 #wipeout  #surfing",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/Rvhj2Z1jB8A/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/Rvhj2Z1jB8A/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/Rvhj2Z1jB8A/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          }
+        },
+        "channelTitle": "Cruz Dinofa",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-08-09T02:10:42Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "khAfAs2cqYNfWw0R5IFvXBrhLNE",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "rHJt6uYsLEU"
+      },
+      "snippet": {
+        "publishedAt": "2025-08-26T01:39:02Z",
+        "channelId": "UCzvsOVsHItWAY4ZTwarO1lg",
+        "title": "@molly_tuschen (IG) on the north shore of #Oahu #Hawaii #surfing #surfer #surfergirl",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/rHJt6uYsLEU/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/rHJt6uYsLEU/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/rHJt6uYsLEU/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          }
+        },
+        "channelTitle": "Totland.pictures",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-08-26T01:39:02Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "9uBUBjYHZJWQyqth_y3zC3vzo_8",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "SkwPbkgsHSU"
+      },
+      "snippet": {
+        "publishedAt": "2023-11-01T04:11:41Z",
+        "channelId": "UC_mxRACf5EueX6umgb1chNQ",
+        "title": "🏄\u200d♂️🏄\u200d♂️🌊Lil Dude Getting Surf Lessons From the Master Raimana #surfranch 🔥🔥🏄\u200d♂️🥷",
+        "description": "Super chill day surfing at surf ranch. What a fortunate experience to have a Raimana in the pool to teach and offer his expertise ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/SkwPbkgsHSU/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/SkwPbkgsHSU/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/SkwPbkgsHSU/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          }
+        },
+        "channelTitle": "Luke’s Surf Channel",
+        "liveBroadcastContent": "none",
+        "publishTime": "2023-11-01T04:11:41Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "Rbxv27GvXfE9ZWpdQoRNgW-L2bY",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "r2TwpNQzMZ0"
+      },
+      "snippet": {
+        "publishedAt": "2025-12-09T19:00:54Z",
+        "channelId": "UC4qa5EroJxnQM6Sng9WhgsQ",
+        "title": "Surfing MASSIVE 50ft Biggest Swell of the Year on North Shore Hawaii",
+        "description": "It feels like every year that I book a flight to Hawaii the swell of the century pops up & I start fearing for my life. This year was no ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/r2TwpNQzMZ0/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/r2TwpNQzMZ0/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/r2TwpNQzMZ0/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          }
+        },
+        "channelTitle": "Ben Gravy",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-12-09T19:00:54Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "wp2yclAuEjQOapDXR6FiwskbhVU",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "iMK2-aXR-J4"
+      },
+      "snippet": {
+        "publishedAt": "2025-09-10T15:15:10Z",
+        "channelId": "UCA9V7lYDPCyqW4rzMUr5UuA",
+        "title": "Kelly Slater hurts his head 😬 #surfing",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/iMK2-aXR-J4/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/iMK2-aXR-J4/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/iMK2-aXR-J4/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          }
+        },
+        "channelTitle": "Cruz Dinofa",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-09-10T15:15:10Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "2mOZSJ6Mfx9mYn0eqPc6jGjvaLE",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "U9rfQ-MsUZY"
+      },
+      "snippet": {
+        "publishedAt": "2023-07-26T18:00:29Z",
+        "channelId": "UCwf1EqcZDlXCypkTovI9Mjg",
+        "title": "Surf day “fail” 🌊👙🐠 #surfing #floridalife #underwater",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/U9rfQ-MsUZY/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/U9rfQ-MsUZY/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/U9rfQ-MsUZY/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          }
+        },
+        "channelTitle": "Brynley Joyner",
+        "liveBroadcastContent": "none",
+        "publishTime": "2023-07-26T18:00:29Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "NBdQVMXtUzRARjoeo0_I7M7z5Rg",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "G0XyrIarLyA"
+      },
+      "snippet": {
+        "publishedAt": "2024-05-28T22:42:59Z",
+        "channelId": "UC4i3-yfVazfuqwoz71T79Sw",
+        "title": "Every surfers nightmare. Christofher Muñoz diving under an avalanche at Punta De Lobos, Chile.",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/G0XyrIarLyA/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/G0XyrIarLyA/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/G0XyrIarLyA/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          }
+        },
+        "channelTitle": "Surfline",
+        "liveBroadcastContent": "none",
+        "publishTime": "2024-05-28T22:42:59Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "sexiapYXaIPAN8IWRjv62VsR6C0",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "VHUnCv_zOPQ"
+      },
+      "snippet": {
+        "publishedAt": "2025-10-02T17:00:45Z",
+        "channelId": "UCPqpJgRWQHD0LB0s5vdM29w",
+        "title": "Have you ever seen something like this in surfing?! #wipeout #surfing #bigwaves #swell",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/VHUnCv_zOPQ/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/VHUnCv_zOPQ/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/VHUnCv_zOPQ/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          }
+        },
+        "channelTitle": "James Ferrell",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-10-02T17:00:45Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "_tGy7Jgb-NfSyppBH57fblodiZA",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "F1yNCXy-Aq8"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-07T20:23:48Z",
+        "channelId": "UC872RKj6dZvGitvVF0OO76g",
+        "title": "Surfs up! Run! Grab your boards! #surf #tsunami #ocean #waves #beach",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/F1yNCXy-Aq8/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/F1yNCXy-Aq8/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/F1yNCXy-Aq8/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          }
+        },
+        "channelTitle": "Status",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-07T20:23:48Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "rfsTbNk0kVa8M-VfcOoWg_j84ag",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "Oh2r3XRCMfQ"
+      },
+      "snippet": {
+        "publishedAt": "2024-05-05T20:04:17Z",
+        "channelId": "UC--3c8RqSfAqYBdDjIG3UNA",
+        "title": "Which Water Color&#39;s the Best For Surfing?",
+        "description": "Which Water Color's the Best For Surfing? #FreeSurfing #Teahupoo #Brazil.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/Oh2r3XRCMfQ/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/Oh2r3XRCMfQ/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/Oh2r3XRCMfQ/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          }
+        },
+        "channelTitle": "Red Bull Surfing",
+        "liveBroadcastContent": "none",
+        "publishTime": "2024-05-05T20:04:17Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "QLu4t3oRFP4KKflmdE_KGfbapec",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "rZtwTMaTaHg"
+      },
+      "snippet": {
+        "publishedAt": "2025-06-20T07:51:22Z",
+        "channelId": "UCL6usCVj8wV_j2LeY7pO1DA",
+        "title": "THE DUCKDIVE FROM HELL ☠️ Shane Ackerman // Astronaut In The Ocean 🎬 #surf #bodyboarding",
+        "description": "THE DUCKDIVE FROM HELL ☠️ Shane Ackerman // Astronaut In The Ocean #surf #bodyboarding.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/rZtwTMaTaHg/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/rZtwTMaTaHg/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/rZtwTMaTaHg/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          }
+        },
+        "channelTitle": "We Bodyboard",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-06-20T07:51:22Z"
+      }
+    }
+  ]
+}
